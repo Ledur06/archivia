@@ -1,0 +1,14 @@
+# Ce dépôt ne contient que la démo fictive : tout autre document est refusé.
+data/
+.env
+*.pdf
+*.csv
+*.xls*
+*.docx
+*.json
+__pycache__/
+.pytest_cache/
+
+!demo/registre_scanne.pdf
+!demo/registre_extrait.xlsx
+!demo/verite_terrain.csv
